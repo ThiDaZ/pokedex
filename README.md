@@ -1,65 +1,72 @@
-# Welcome to your Expo app 👋
+# Pokédex App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A Pokédex mobile application built with **Expo** that fetches and displays Pokémon data using the **PokéAPI**.
 
-## Get started
+---
 
-To start the app, in your terminal run:
+## Features
 
-```bash
-npm run start
-```
+- Browse a list of Pokémon
+- View detailed Pokémon information
+- Clean and modern UI
+- Fast and lightweight Expo setup
 
-In the output, you'll find options to open the app in:
+---
 
-- [a development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [an Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [an iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Tech Stack
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- **Expo**
+- **React Native**
+- **PokéAPI**
+- **pnpm**
 
-## Workflows
+---
 
-This project is configured to use [EAS Workflows](https://docs.expo.dev/eas/workflows/get-started/) to automate some development and release processes. These commands are set up in [`package.json`](./package.json) and can be run using NPM scripts in your terminal.
+## Getting Started
 
-### Previews
+### Prerequisites
+- Node.js
+- pnpm
+- Expo Go app (for running on a real device)
 
-Run `npm run draft` to [publish a preview update](https://docs.expo.dev/eas/workflows/examples/publish-preview-update/) of your project, which can be viewed in Expo Go or in a development build.
-
-### Development Builds
-
-Run `npm run development-builds` to [create a development build](https://docs.expo.dev/eas/workflows/examples/create-development-builds/). Note - you'll need to follow the [Prerequisites](https://docs.expo.dev/eas/workflows/examples/create-development-builds/#prerequisites) to ensure you have the correct emulator setup on your machine.
-
-### Production Deployments
-
-Run `npm run deploy` to [deploy to production](https://docs.expo.dev/eas/workflows/examples/deploy-to-production/). Note - you'll need to follow the [Prerequisites](https://docs.expo.dev/eas/workflows/examples/deploy-to-production/#prerequisites) to ensure you're set up to submit to the Apple and Google stores.
-
-## Hosting
-
-Expo offers hosting for websites and API functions via EAS Hosting. See the [Getting Started](https://docs.expo.dev/eas/hosting/get-started/) guide to learn more.
-
-
-## Get a fresh project
-
-When you're ready, run:
+### Installation
 
 ```bash
-npm run reset-project
+pnpm install
+
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### Run the app
 
-## Learn more
+```bash
+pnpm start
 
-To learn more about developing your project with Expo, look at the following resources:
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Scan the QR code using **Expo Go** or run it on an emulator.
 
-## Join the community
+----------
 
-Join our community of developers creating universal apps.
+##  UI Credits
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+This project uses UI design/components inspired by or sourced from:
+
+-   **[[Saepul Nahwan](https://dribbble.com/saepulnahwan23)]** – [link here](https://dribbble.com/shots/6545819-Pokedex-App/attachments/6545819-Pokedex-App?mode=media)
+    
+
+All credit goes to the original creator(s).  
+If you are the owner of the UI and want changes or removal, feel free to reach out.
+
+----------
+
+## API
+
+-   [PokéAPI](https://pokeapi.co/) — Pokémon images and data are provided by PokéAPI.
+    
+
+----------
+
+## License
+
+This project is for educational purposes.  
+Feel free to fork and modify.
